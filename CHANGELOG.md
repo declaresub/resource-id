@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+* Drop support for Python 3.10; require Python >= 3.11. Add Python 3.14 and 3.15.
+
 ## 1.6.0
 * Add optional **litestar** integration: `pip install resource-id[litestar]` registers `ResourceId` as a `{id:resourceid}` path-parameter type and provides `ResourceIdSchemaPlugin` (correct OpenAPI schema for `ResourceId` fields) and `ResourceIdPathParameter`.
 * `ResourceId` now accepts only `str`, `int`, `uuid.UUID`, or another `ResourceId`. Inputs such as `float`, `Decimal`, and `Fraction` are rejected with `TypeError` instead of being silently truncated. **This is a breaking change** for code relying on the previous `__int__`-based acceptance.

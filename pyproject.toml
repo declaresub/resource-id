@@ -38,7 +38,7 @@ litestar = ["litestar>=2"]
 dev = [
     'pytest==9.2.0',
     'pytest-cov==7.1.0',
-    'ruff==0.17.3',
+    'ruff==0.17.6',
     'hypothesis>=6.0',
     "jsonschema>=4.26.0",
 ]
